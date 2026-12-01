@@ -1,0 +1,5 @@
+source,version,url,scope
+Packomania,Table last updated 2026-11-17; fetched 2026-12-01,https://www.packomania.com/csqv/csqv.html,5112 posted counts; maximum of ASCII and HTML scores
+Lindell S. Cumes,Public ancillary values fetched 2026-12-01,https://qwntl.com/paper-new-constructions,306 values; preserve stronger raw or saved verified scores
+Jason Liang,ff5ff02fff3e6fa23b9e6ad8c6f48c96160acafb,https://github.com/jasonzliang/circle-packing-sota,All current published result tables plus saved exact witnesses; conservative 1e-12 allowance on rounded table values
+Willy Nilsson,1c94c84e8f57e1fa640b7883a78b3bf99932434c,https://github.com/WillyNilsson/open-math-agents/tree/research/external-verifiers,92 reconstructed and verified public pending candidates

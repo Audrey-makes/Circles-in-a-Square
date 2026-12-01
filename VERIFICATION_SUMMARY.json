@@ -1,0 +1,13 @@
+{
+  "contact_warnings": [],
+  "exact_score_comparisons": 5029,
+  "failures": [],
+  "scope": "Exact feasibility and recorded sums; approximate contact counts separate; no optimality claim.",
+  "status": "PASS",
+  "verified": 5029,
+  "wall_seconds": 362.9294118536636,
+  "verifier_sha256": "6d9b6404325cab251d4e5eba1d19743d36262edef14ead7ae42eb369510b0a49",
+  "measured_environment": "Generator host; elapsed time is hardware-dependent",
+  "n10000_seconds": 0.27176378574222326,
+  "checked_date": "2026-12-01"
+}

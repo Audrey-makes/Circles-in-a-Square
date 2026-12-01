@@ -3,7 +3,9 @@
 **Audrey Hillenbrand**  
 University of Chicago Laboratory Schools High School
 
-I study how to arrange circles of different sizes inside a square so that they do not overlap and the sum of their radii is as large as possible. This repository presents 335 packings from that research: as of Packomania's November 1, 2026 table, 287 beat its posted scores, plus 48 new counts the table does not list. All 335 were submitted to Packomania on November 4, 2026; acceptance is pending.
+I study how to arrange circles of different sizes inside a square so that they do not overlap and the sum of their radii is as large as possible. This December 1, 2026 update contains **5,029 packings**: **4,894** exceed the strongest available external score checked for their circle count by more than **0.000001**, and **135** are counts absent from Packomania's table when checked that day. It adds 4,716 counts to the repository and improves the previously released files for 313 counts. This update was published on GitHub on December 1, 2026 and prepared for submission to Packomania.
+
+The November 4 submission contained 335 packings: 287 improvements over Packomania's November 1 table and 48 counts absent from that table. Those historical results remain preserved in the original dated release. Counts newly included here are new to this repository, not claims that those counts have never been studied.
 
 ## The problem
 
@@ -17,7 +19,7 @@ where $r_i$ is the radius of circle $i$. Every circle must fit inside the unit s
 
 This differs from maximizing the area covered by the circles. A useful change can make some circles smaller while enlarging others by a greater total amount. Because the circles constrain one another, an improvement in one part of the square may require adjustments elsewhere. Many arrangements resist further improvement even when a better arrangement exists.
 
-![Circle packings for N112, N314 and N1024](assets/packing_examples.svg)
+![Current packing examples for N234, N314 and N1024](assets/packing_examples.svg)
 
 ## My research
 
@@ -25,7 +27,7 @@ I worked on this from September to November 2026, about six hours a week, alongs
 
 I use a repeated cycle of **research → hypothesis → test → analysis → revision**. I study the problem, identify questions, design comparisons, assess the results, and use what I learn to guide the next experiments.
 
-I direct the research, choose the tests, and assess the evidence. I use Astra, an OpenAI ChatGPT model, to help implement and run project code and analyze the outcomes. The project also uses and adapts published solvers, credited below.
+I direct the research, choose the tests, and assess the evidence. I use Astra, an OpenAI ChatGPT model, to help implement and run project code and analyze the outcomes. Related AI-assisted project work, including work with Claude, also contributed constructions and refinements. The project uses and adapts published solvers, credited below; not every published arrangement was independently discovered by the native generator.
 
 One important lesson is that improving a starting arrangement does not necessarily improve the best known result. I distinguish gains over an experiment's starting point from gains over my retained results and the published benchmark.
 
@@ -47,45 +49,48 @@ Different circle counts benefit from different arrangements and search routes. T
 
 ## Results
 
-The comparisons use Packomania's table downloaded on **November 1, 2026**.
+The **4,894 material leads** were checked on **December 1, 2026** against Packomania's posted table (last updated November 17), Jason Liang's published result tables, Lindell S. Cumes's published ancillary results, and Willy Nilsson's 92 publicly available pending candidates. Each material lead is compared with the strongest reference available for that count. The other **135 packings** are for counts absent from the Packomania table fetched that day. The exact references and source coverage are recorded in `data/RESULTS.csv` and `data/EXTERNAL_REFERENCES.csv`.
 
 | Category | Number of circle counts |
 |---|---:|
-| Scores exceeding the website by more than 0.000001 | 287 |
-| Counts absent from that website snapshot | 48 |
-| Total included | 335 |
+| Material leads over the strongest available external reference | 4,894 |
+| New counts absent from the checked Packomania table | 135 |
+| New to this repository | 4,716 |
+| Improved versions of previously released counts | 313 |
+| Total packings in this update | 5,029 |
 
-The initial release included 39 of the 48 unlisted counts found in this project. After additional contact finishing and construction, the remaining nine now meet Packomania's 3N-contact criterion (at least 3N contacts in total between circles or between circles and walls, where N is the number of circles) and are included here.
+All 5,029 packing files pass exact checks of containment, non-overlap and their recorded sums. They also satisfy the 3N-contact condition in Packomania's current submission hints: at least 3N total circle-circle and circle-wall contacts, counted at a strict distance gap below 3e-12. The contact threshold never permits overlap. Thirty-four material-lead packings and the new-count packing at N5482 received additional precision finishing to meet this condition; their earlier geometries remain preserved in the research records.
 
-The 0.000001 threshold is my reporting cutoff, not a stated Packomania acceptance rule. These are computational results, not proofs of global optimality. The 48 unlisted counts are potential additions to the website, rather than claims that those counts have never been studied.
+The 0.000001 threshold is my reporting cutoff, not a stated Packomania acceptance rule. “New counts” means absent from the Packomania table checked on December 1; it is not a claim that those counts were never studied or a priority claim. These are computational constructions, not proofs of global optimality. “Strongest available external” does not cover pending submissions whose scores or coordinates were unavailable: Denoual's 4,905 pending N5001–10000 candidates, Alimi's 129 pending candidates, and Heap's pending results. Some unseen pending submissions may cover the 135 counts. No claim is made to have beaten them.
 
-The largest absolute leads in this release are:
+The largest leads over the strongest checked references are:
 
-| N | Radius sum, rounded | Website sum | Difference, rounded |
+| N | Radius sum | Strongest available external sum | Lead |
 |---:|---:|---:|---:|
-| 7396 | 46.091252476015 | 46.035967997707 | +0.055284478308 |
-| 9801 | 53.068829058133 | 53.015624816539 | +0.053204241594 |
-| 5041 | 38.022949097220 | 37.975219102505 | +0.047729994715 |
-| 1024 | 17.084471242609 | 17.059358817280 | +0.025112425329 |
-| 7744 | 47.154533578632 | 47.130009798205 | +0.024523780427 |
+| 2298 | 25.645813465790 | 25.607803013338 | 0.038010452452 |
+| 5480 | 39.663630686647 | 39.625989294102 | 0.037641392545 |
+| 3958 | 33.690262930932 | 33.652778239297 | 0.037484691635 |
+| 5275 | 38.911137250705 | 38.874174781028 | 0.036962469677 |
+| 3960 | 33.699738002140 | 33.662788986344 | 0.036949015796 |
 
-The GitHub release and accompanying Packomania submission contain the same 335 packing files.
+The GitHub update and accompanying Packomania submission contain the same 5,029 packing files, byte for byte. The current update replaces the working data tables as one consistent snapshot; the original release remains unchanged.
 
 ## Verify it yourself
 
 Run `python3 verify_pck.py --all` from the repository folder; it uses Python 3.9 or later and no extra packages, and prints PASS or FAIL for each file.
-The checker reads the stored decimals as exact rational numbers, checks containment and non-overlap, and compares the exact radius sums with `data/RESULTS.csv`.
-Contact proximity is reported separately using a strict gap below 3e-12; it never permits overlap. These checks do not prove global optimality or establish website acceptance.
+The checker reads stored decimals as exact rational numbers, checks containment and non-overlap, and compares exact radius sums with `data/RESULTS.csv`.
+Contact proximity is reported separately at a strict gap below 3e-12. These checks do not prove global optimality or establish website acceptance.
 
 ## Acknowledgments
 
-Packomania, maintained by Eckard Specht, provided benchmark tables and published coordinates credited to its contributing record holders. Jason Liang's published packings and circle-packing solvers provided additional starting points and optimization tools. The adaptive-jam finishing branch uses a project implementation derived from Arnold Castro's adaptive-box method. These contributions are distinct from my experiment design and assessment of the results.
+Packomania, maintained by Eckard Specht, provided benchmark tables and published coordinates credited to its contributing record holders, including Jean-René Denoual. Jason Liang's published packings and solvers provided additional starting points and optimization tools. Results published by Lindell S. Cumes and Willy Nilsson were also studied as external comparisons and possible starting geometries. The adaptive-jam branch uses a project implementation derived from Arnold Castro's adaptive-box method. These contributions are distinct from my experiment design and assessment.
+
+The data include project-generated arrangements, refinements of prior sources, and constructions returned by related AI-assisted project research. `data/PROVENANCE.csv` records contribution classes, geometry hashes and process-record hashes; it is not a complete public reconstruction of every donor chain. Source credit is retained in the research records. A listed website record holder identifies the comparison entry, not necessarily the starting geometry for our result.
 
 ## Release and submission status
 
-Repository created and initial results committed: November 4, 2026. Benchmark snapshot: November 1, 2026.
-Submitted to Packomania on November 4, 2026; acceptance pending.
+Repository created and initial results committed: November 4, 2026. The first 335 packings were submitted on November 4; some now appear in Packomania's table. This successor package was prepared December 1, 2026. The GitHub update was published December 1, 2026. Confirmation of the new submission’s sending date and acceptance is not yet recorded.
 
 ## Data license
 
-My contributions to the packing data and score tables are available under the Creative Commons Attribution 4.0 International license (CC BY 4.0). Please credit Audrey Hillenbrand, Circles in a Square, and identify any changes. Third-party rights and source credits remain applicable; see LICENSE.
+My contributions to the packing data and score tables are available under Creative Commons Attribution 4.0 (CC BY 4.0). Please credit Audrey Hillenbrand, Circles in a Square, and identify changes. Third-party rights and source credits remain applicable; see LICENSE.
