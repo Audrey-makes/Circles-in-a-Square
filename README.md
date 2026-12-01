@@ -94,8 +94,6 @@ Contact proximity is reported separately at a strict gap below 3e-12. These chec
 
 Packomania, maintained by Eckard Specht, provided benchmark tables and published coordinates credited to its contributing record holders, including Jean-René Denoual. Jason Liang's published packings and solvers provided additional starting points and optimization tools. Results published by Lindell S. Cumes and Willy Nilsson were also studied as external comparisons and possible starting geometries. The adaptive-jam branch uses a project implementation derived from Arnold Castro's adaptive-box method. These contributions are distinct from my experiment design and assessment.
 
-The data include project-generated arrangements, refinements of prior sources, and constructions returned by related AI-assisted project research. `data/PROVENANCE.csv` records contribution classes, geometry hashes and process-record hashes; it is not a complete public reconstruction of every donor chain. Source credit is retained in the research records. A listed website record holder identifies the comparison entry, not necessarily the starting geometry for our result.
-
 ## Release and submission status
 
 Repository created and initial results committed: November 4, 2026. The first 335 packings were submitted on November 4; some now appear in Packomania's table. This successor package was prepared December 1, 2026. The GitHub update was published December 1, 2026. Confirmation of the new submission’s sending date and acceptance is not yet recorded.
