@@ -7,6 +7,15 @@ I study how to arrange circles of different sizes inside a square so that they d
 
 The November 4 submission contained 335 packings: 287 improvements over Packomania's November 1 table and 48 counts absent from that table. Those historical results remain preserved in the original dated release. Counts newly included here are new to this repository, not claims that those counts have never been studied.
 
+## Published datasets
+
+| Version | Packings | Results at publication | Data |
+|---|---:|---|---|
+| **December 1, 2026 — current update** | **5,029** | 4,894 material leads over the strongest available external scores checked, plus 135 counts absent from the checked Packomania table | [Scores](data/RESULTS.csv) · [Coordinates](packings/) · [Research update](RELEASE_NOTES.md) |
+| **November 4, 2026 — original release** | **335** | 287 improvements over Packomania's November 1 table, plus 48 counts absent from that table | [Original release and downloads](https://github.com/Audrey-makes/Circles-in-a-Square/releases/tag/v1.0.0-2026-11-04) · [Original coordinates](https://github.com/Audrey-makes/Circles-in-a-Square/tree/v1.0.0-2026-11-04/packings) |
+
+The November files remain available unchanged. The December update improves 313 of those counts and adds 4,716 counts; the other 22 November counts remain in the original release. These datasets overlap, so their totals should not be added together.
+
 ## The problem
 
 For a fixed number of circles, $N$, the objective is to maximize
