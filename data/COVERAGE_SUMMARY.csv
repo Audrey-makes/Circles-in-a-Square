@@ -1,0 +1,5 @@
+category,counts,scope
+material_external_lead,9802,Strongest externally sourced comparison score checked exceeded by more than 0.000001
+no_material_external_lead,198,Ties or smaller gains or below the external reference
+unbenchmarked,5000,N10001-N15000; no comparison score found in sources checked
+total,15000,All integer counts N1-N15000

@@ -1,17 +1,40 @@
-# Results — December 1, 2026
+# Results — December 2026 update
 
-This successor contains **5,029 packings**: **4,894 material leads** over the strongest available external score checked at each included N, plus **135 counts absent from Packomania's table** when fetched on December 1. The material-lead reporting cutoff is strictly greater than 0.000001.
+The research collection covers every count from **N1 to N15000**. As of the December 30 comparison, **9,802 of its 10,000 benchmarked counts exceed the strongest externally sourced comparison score checked by more than 0.000001**. For another 5,000 counts, no comparison score was found in the sources checked. This release submits 9,753 of those leads plus all 5,000 unbenchmarked results: **14,753 files**. The remaining 49 leads were retained without resubmission.
 
-**4,716 counts** are new to this repository; **313** replace lower-scoring files from the November 4 release. The 22 other historical release counts are omitted from this update; `data/PREVIOUS_RELEASE_STATUS.csv` records why. Their original files remain in the original dated release.
+The two tables below classify those same 14,753 files against different references; their totals should not be added together.
 
-Every file passes exact feasibility, exact sum comparison and the strict 3N-contact check. Twenty material-lead source witnesses required conservative rounding to the common 24-decimal format; the largest total-radius loss was below 2.44e-22. The 135 new-count exports have zero score loss. All comparisons use the actual exported sums.
+| Compared with the posted table and earlier submission | Counts |
+|---|---:|
+| Improved counts already in the checked Packomania table | 4,865 |
+| Improved counts from my December 1 submission that were absent from that table | 135 |
+| Additional counts absent from both | 9,753 |
+| **Total packings in this update** | **14,753** |
 
-| N | Radius sum | Strongest available external sum | Lead |
+The first two rows give the **5,000 improvements**. This uses the December 1 submission as a comparison baseline without assuming its acceptance.
+
+The external-score comparison is a separate classification of the same files:
+
+| External comparison | Counts |
+|---|---:|
+| Material leads over the strongest externally sourced comparison score checked | 9,753 |
+| No comparison score found in the sources checked | 5,000 |
+| **Total** | **14,753** |
+
+The largest leads over the strongest externally sourced comparison scores checked are:
+
+| N | Radius sum | Externally sourced comparison sum | Lead |
 |---:|---:|---:|---:|
-| 2298 | 25.645813465790 | 25.607803013338 | 0.038010452452 |
-| 5480 | 39.663630686647 | 39.625989294102 | 0.037641392545 |
-| 3958 | 33.690262930932 | 33.652778239297 | 0.037484691635 |
-| 5275 | 38.911137250705 | 38.874174781028 | 0.036962469677 |
-| 3960 | 33.699738002140 | 33.662788986344 | 0.036949015796 |
+| 3055 | 29.590242964484 | 29.546594123144 | 0.043648841340 |
+| 4676 | 36.633411235449 | 36.590150673313 | 0.043260562136 |
+| 5275 | 38.917262436524 | 38.874174781028 | 0.043087655496 |
+| 5443 | 39.533632904958 | 39.490954839533 | 0.042678065425 |
+| 5274 | 38.913516556089 | 38.871119458824 | 0.042397097265 |
 
-The complete 5,029-row table is `data/RESULTS.csv`; `data/MATERIAL_LEADS.csv` contains the 4,894 material leads and `data/NEW_COUNTS.csv` contains the 135 counts absent from the checked Packomania table. “New count” is a table-coverage description, not a claim of first discovery. External references, unavailable pending submissions, and verification instructions are described in README.md. Published on GitHub December 1, 2026; Packomania submission confirmation and acceptance are not yet recorded.
+The counts refer to the same 14,753 files, classified in two ways. Complete exact sums, benchmarks, contacts and file hashes: [data/RESULTS.csv](data/RESULTS.csv). No-reference results: [data/UNBENCHMARKED.csv](data/UNBENCHMARKED.csv).
+
+The unbenchmarked results cover N10001–15000. Of these, 4,998 are first-time submissions; N10001 and N10002 replace earlier files. “Additional” means absent from the comparison sources, not that a count was never studied.
+
+Comparisons take the maximum of saved December 27 external evidence, supplied score tables reviewed December 30, and Packomania's table checked December 30. Unavailable pending results and later publications are outside this comparison. The 0.000001 cutoff is a reporting convention. See [verification](VERIFICATION_SUMMARY.json) for the feasibility and contact checks.
+
+Submitted to Packomania on December 30, 2026; acceptance is pending.

@@ -1,24 +1,104 @@
 {
   "schema": "packing-publication/v3",
-  "prepared_utc": "2026-12-01T13:04:11.279048+00:00",
+  "prepared_date": "2026-12-30",
+  "status": "PACKOMANIA_SUBMITTED_RELEASE_SNAPSHOT",
   "author": "Audrey Hillenbrand",
-  "affiliation": "University of Chicago Laboratory Schools High School",
-  "counts": 5029,
-  "new_to_repository": 4716,
-  "improved_previous_release": 313,
-  "external_checked_date": "2026-12-01",
-  "packomania_table_last_update": "2026-11-17",
-  "reporting_cutoff_exact": "1/1000000",
-  "contact_gap_strictly_below": "3/1000000000000",
-  "contact_minimum": "3N",
-  "status": "PUBLISHED_ON_GITHUB",
-  "proposed_release_tag": "v2.0.0-2026-12-01",
-  "registry_sha256": "a160d3d947a73525b1b74fb262a45020c13d3d40fd8723f2ce325440b935e706",
-  "results_csv_sha256": "f798f88131fb7fe586d485c64cfd63a9e822b4939cdf4fc7581e3466b95a09f5",
-  "verifier_sha256": "6d9b6404325cab251d4e5eba1d19743d36262edef14ead7ae42eb369510b0a49",
-  "generator_code_included": false,
-  "material_leads": 4894,
-  "new_packomania_counts": 135,
-  "github_publication_date": "2026-12-01",
-  "packomania_submission_status": "SENDING_DATE_NOT_CONFIRMED"
+  "counts": 14753,
+  "known_external_wins": 9753,
+  "unbenchmarked": 5000,
+  "first_time_unbenchmarked": 4998,
+  "unbenchmarked_previous_replacements": [
+    10001,
+    10002
+  ],
+  "improvements_over_previous_submission_and_table": 5000,
+  "additional_counts": 9753,
+  "source_registry_sha256": "b91c5e84961e57f609da4c069d35b3735b094aeebbf65b67e76b771acb9f8b2a",
+  "public_previous_snapshot_commit": "a22cbc4899bcd156b22d88b7274868be3963a08a",
+  "external_comparison_scope": "Maximum saved December 27 references, supplied external scores reviewed December 30, and current website scores. Unavailable or later submissions are not covered.",
+  "prior_submission_posting_assumed": false,
+  "generator_source_included": false,
+  "public_provenance_files_included": false,
+  "submission_archive": {
+    "filename": "Audrey_Hillenbrand_csqv_2026-12-30.zip",
+    "bytes": 3323202312,
+    "sha256": "a1c091190351f4a622ca8c82876d4d819396396c8839a18142f8e46b9e80cf60",
+    "members": 14753,
+    "restoration_sha256_check": "PASS for every member",
+    "layout": "Flat csqvN.pck files, same layout as prior submission"
+  },
+  "parts": [
+    {
+      "filename": "Audrey_Hillenbrand_csqv_2026-12-30_part_1_of_4.zip",
+      "bytes": 255768881,
+      "sha256": "62cf4e1b30c52419473491bc61c6f253a26449475fc955df34585d388af37293",
+      "members": 3689,
+      "minimum_N": 115,
+      "maximum_N": 3936
+    },
+    {
+      "filename": "Audrey_Hillenbrand_csqv_2026-12-30_part_2_of_4.zip",
+      "bytes": 601975343,
+      "sha256": "54179b8ae51444a22682fc60a888447baf62fa58eba528330211c4630302a15c",
+      "members": 3689,
+      "minimum_N": 3937,
+      "maximum_N": 7625
+    },
+    {
+      "filename": "Audrey_Hillenbrand_csqv_2026-12-30_part_3_of_4.zip",
+      "bytes": 992164932,
+      "sha256": "e6e6e382ff018af2e016acb90f8bc6fdbe638c4478a05074e00d837aa5067005",
+      "members": 3689,
+      "minimum_N": 7626,
+      "maximum_N": 11314
+    },
+    {
+      "filename": "Audrey_Hillenbrand_csqv_2026-12-30_part_4_of_4.zip",
+      "bytes": 1473259558,
+      "sha256": "f42edfb2f0de805917744344175c58e9cff772da70eb1c75c24589c6a8aec3b3",
+      "members": 3686,
+      "minimum_N": 11315,
+      "maximum_N": 15000
+    }
+  ],
+  "results_sha256": "aac7e67351059da914d93340097f22359f750302838b6252e82234b73543efee",
+  "verification_sha256": "c77d576e0eb6359a0c725698081108b3e6b57411f2b284924316aaa10d1a5a7e",
+  "readme_revision": "2026-12-31 v11; approved text and graphics, historical December 1 download added.",
+  "submitted_to_packomania": "2026-12-30",
+  "submission_date_source": "Owner confirmation",
+  "acceptance_status": "pending",
+  "generator_assistance": "Claude Opus 5.6",
+  "generator_attribution_source": "Owner description",
+  "generator_relationship": "Different from the Astra-assisted generator behind the November 4 and December 1 submissions; builds on earlier results and external tools.",
+  "research_collection_summary": {
+    "counts": 15000,
+    "minimum_N": 1,
+    "maximum_N": 15000,
+    "material_external_leads": 9802,
+    "benchmarked_counts": 10000,
+    "not_material_external_leads": 198,
+    "unbenchmarked_counts": 5000,
+    "comparison_date": "2026-12-30",
+    "submission_material_leads": 9753,
+    "retained_leads_not_resubmitted": 49
+  },
+  "prior_submission_comparison_basis": "December 1 submitted files, regardless of whether posted; actual Packomania table checked December 30.",
+  "comparison_score_label": "Externally sourced comparison scores",
+  "coordinate_layout": {
+    "december_30": "Four separate release coordinate ZIPs; match current data/RESULTS.csv",
+    "repository_packings_directory": "Historical December 1 dataset; match preserved December 1 score table",
+    "dataset_instructions": [
+      "packings/README.md",
+      "data/README.md"
+    ]
+  },
+  "publication_date": "2026-12-31",
+  "release_tag": "v2.0.0-2026-12-31",
+  "historical_december_1_archive": {
+    "file": "Audrey_Hillenbrand_csqv_2026-12-01.zip",
+    "bytes": 505864723,
+    "sha256": "017ca21cde0d91fe0b151f8255877762881ea1f026abbaef3a6fbc43cd61bd12",
+    "entries": 5029,
+    "restoration_check": "All 5,029 members match the preserved December 1 score table hashes."
+  }
 }

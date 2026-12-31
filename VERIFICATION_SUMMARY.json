@@ -1,13 +1,22 @@
 {
-  "contact_warnings": [],
-  "exact_score_comparisons": 5029,
-  "failures": [],
-  "scope": "Exact feasibility and recorded sums; approximate contact counts separate; no optimality claim.",
   "status": "PASS",
-  "verified": 5029,
-  "wall_seconds": 362.9294118536636,
+  "files": 14753,
+  "exact_feasibility_pass": 14753,
+  "exact_score_pass": 14753,
+  "format_pass": 14753,
+  "contact_3N_pass": 14753,
+  "max_export_score_loss_exact": "1431184494702323117846665251469/100000000000000000000000000000000000000000000000000",
+  "known_external_material_leads": 9753,
+  "unbenchmarked": 5000,
+  "comparison_categories": {
+    "improvements_over_prior_submission_or_table": 5000,
+    "additional_counts_absent_from_both": 9753
+  },
+  "previous_submission_baseline": "December 1 submitted files, regardless of whether posted; actual website check retained separately.",
+  "website_checked": "2026-12-30",
+  "website_table_last_update": "2026-11-17",
+  "external_scope": "Maximum saved December 27 references, supplied external scores reviewed December 30, and current website scores. Unavailable or later submissions are not covered.",
   "verifier_sha256": "6d9b6404325cab251d4e5eba1d19743d36262edef14ead7ae42eb369510b0a49",
-  "measured_environment": "Generator host; elapsed time is hardware-dependent",
-  "n10000_seconds": 0.27176378574222326,
-  "checked_date": "2026-12-01"
+  "coordinate_format": "Largest radius; Audrey Hillenbrand; N rows x y r sorted by increasing radius; centred unit square; 24 decimal places.",
+  "no_global_optimality_claim": true
 }
